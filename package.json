@@ -1,0 +1,14 @@
+{
+  "name": "emwani-cafe-digital-ecosystem",
+  "version": "2.0.0",
+  "description": "Full-stack dynamic website for Emwani Café in Dar es Salaam, Tanzania.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node scripts/build.js",
+    "test": "node scripts/build.js --smoke"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
