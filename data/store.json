@@ -7,50 +7,414 @@
     "website": "emwanicoffee.co.tz",
     "hours": "Opens Daily: 07:00 AM",
     "mission": "To create meaningful human connections through coffee, culture, and community while celebrating African heritage through premium hospitality experiences.",
-    "values": ["Authenticity", "Community", "Excellence", "Culture", "Innovation", "Hospitality", "Sustainability"]
+    "values": [
+      "Authenticity",
+      "Community",
+      "Excellence",
+      "Culture",
+      "Innovation",
+      "Hospitality",
+      "Sustainability"
+    ]
   },
   "menu": [
-    { "id": 1, "name": "Emwani Reserve Espresso", "category": "Coffee", "price": 8500, "available": true, "tag": "Signature", "description": "A concentrated Tanzanian roast served with sparkling water and date." },
-    { "id": 2, "name": "Masaki Cold Brew Tonic", "category": "Coffee", "price": 11000, "available": true, "tag": "Refreshing", "description": "Slow-steeped coffee, citrus tonic, and sand-gold garnish." },
-    { "id": 3, "name": "Spiced Zanzibar Latte", "category": "Coffee", "price": 10500, "available": true, "tag": "Heritage", "description": "Espresso, cardamom, clove, vanilla, and velvet milk." },
-    { "id": 4, "name": "Forest Green Matcha", "category": "Tea", "price": 9500, "available": true, "tag": "Wellness", "description": "Ceremonial matcha with oat milk and honey." },
-    { "id": 5, "name": "Hibiscus Citrus Iced Tea", "category": "Tea", "price": 8000, "available": true, "tag": "Botanical", "description": "Hibiscus, orange peel, mint, and cold citrus infusion." },
-    { "id": 6, "name": "Baobab Honey Pancakes", "category": "Breakfast", "price": 18000, "available": true, "tag": "Morning", "description": "Fluffy pancakes with baobab cream and local honey." },
-    { "id": 7, "name": "Avocado Toast Royale", "category": "Breakfast", "price": 16500, "available": true, "tag": "Fresh", "description": "Sourdough, avocado, chili oil, herbs, and seeds." },
-    { "id": 8, "name": "Cardamom Croissant", "category": "Pastries", "price": 7500, "available": true, "tag": "Baked", "description": "Butter croissant with warm cardamom glaze." },
-    { "id": 9, "name": "Cocoa Date Tart", "category": "Desserts", "price": 12000, "available": false, "tag": "Sold out", "description": "Dark cocoa shell with date caramel and sea salt." },
-    { "id": 10, "name": "Kilwa Prawn Bowl", "category": "Lunch", "price": 26500, "available": true, "tag": "Coastal", "description": "Grilled prawns, coconut rice, greens, and mango relish." },
-    { "id": 11, "name": "Heritage Chicken Wrap", "category": "Lunch", "price": 21000, "available": true, "tag": "Popular", "description": "Spiced chicken, crisp salad, yogurt sauce, and chapati wrap." },
-    { "id": 12, "name": "Platinum Tasting Flight", "category": "Signature Specials", "price": 32000, "available": true, "tag": "Experience", "description": "Three reserve coffees paired with miniature pastries." }
+    {
+      "id": 1,
+      "name": "Emwani Reserve Espresso",
+      "category": "Coffee",
+      "price": 8500,
+      "available": true,
+      "tag": "Signature",
+      "description": "A concentrated Tanzanian roast served with sparkling water and date."
+    },
+    {
+      "id": 2,
+      "name": "Masaki Cold Brew Tonic",
+      "category": "Coffee",
+      "price": 11000,
+      "available": true,
+      "tag": "Refreshing",
+      "description": "Slow-steeped coffee, citrus tonic, and sand-gold garnish."
+    },
+    {
+      "id": 3,
+      "name": "Spiced Zanzibar Latte",
+      "category": "Coffee",
+      "price": 10500,
+      "available": true,
+      "tag": "Heritage",
+      "description": "Espresso, cardamom, clove, vanilla, and velvet milk."
+    },
+    {
+      "id": 4,
+      "name": "Forest Green Matcha",
+      "category": "Tea",
+      "price": 9500,
+      "available": true,
+      "tag": "Wellness",
+      "description": "Ceremonial matcha with oat milk and honey."
+    },
+    {
+      "id": 5,
+      "name": "Hibiscus Citrus Iced Tea",
+      "category": "Tea",
+      "price": 8000,
+      "available": true,
+      "tag": "Botanical",
+      "description": "Hibiscus, orange peel, mint, and cold citrus infusion."
+    },
+    {
+      "id": 6,
+      "name": "Baobab Honey Pancakes",
+      "category": "Breakfast",
+      "price": 18000,
+      "available": true,
+      "tag": "Morning",
+      "description": "Fluffy pancakes with baobab cream and local honey."
+    },
+    {
+      "id": 7,
+      "name": "Avocado Toast Royale",
+      "category": "Breakfast",
+      "price": 16500,
+      "available": true,
+      "tag": "Fresh",
+      "description": "Sourdough, avocado, chili oil, herbs, and seeds."
+    },
+    {
+      "id": 8,
+      "name": "Cardamom Croissant",
+      "category": "Pastries",
+      "price": 7500,
+      "available": true,
+      "tag": "Baked",
+      "description": "Butter croissant with warm cardamom glaze."
+    },
+    {
+      "id": 9,
+      "name": "Cocoa Date Tart",
+      "category": "Desserts",
+      "price": 12000,
+      "available": false,
+      "tag": "Sold out",
+      "description": "Dark cocoa shell with date caramel and sea salt."
+    },
+    {
+      "id": 10,
+      "name": "Kilwa Prawn Bowl",
+      "category": "Lunch",
+      "price": 26500,
+      "available": true,
+      "tag": "Coastal",
+      "description": "Grilled prawns, coconut rice, greens, and mango relish."
+    },
+    {
+      "id": 11,
+      "name": "Heritage Chicken Wrap",
+      "category": "Lunch",
+      "price": 21000,
+      "available": true,
+      "tag": "Popular",
+      "description": "Spiced chicken, crisp salad, yogurt sauce, and chapati wrap."
+    },
+    {
+      "id": 12,
+      "name": "Platinum Tasting Flight",
+      "category": "Signature Specials",
+      "price": 32000,
+      "available": true,
+      "tag": "Experience",
+      "description": "Three reserve coffees paired with miniature pastries."
+    }
   ],
   "products": [
-    { "id": 101, "name": "Emwani House Beans", "type": "Coffee Beans", "price": 28000, "stock": 42, "image": "beans" },
-    { "id": 102, "name": "Masaki Ceramic Mug", "type": "Mugs", "price": 34000, "stock": 18, "image": "mug" },
-    { "id": 103, "name": "Heritage Tote", "type": "Branded Merchandise", "price": 42000, "stock": 25, "image": "tote" },
-    { "id": 104, "name": "Digital Gift Card", "type": "Gift Cards", "price": 50000, "stock": 999, "image": "gift" },
-    { "id": 105, "name": "Pour-Over Starter Kit", "type": "Accessories", "price": 88000, "stock": 9, "image": "kit" }
+    {
+      "id": 101,
+      "name": "Emwani House Beans",
+      "type": "Coffee Beans",
+      "price": 28000,
+      "stock": 42,
+      "image": "beans"
+    },
+    {
+      "id": 102,
+      "name": "Masaki Ceramic Mug",
+      "type": "Mugs",
+      "price": 34000,
+      "stock": 18,
+      "image": "mug"
+    },
+    {
+      "id": 103,
+      "name": "Heritage Tote",
+      "type": "Branded Merchandise",
+      "price": 42000,
+      "stock": 25,
+      "image": "tote"
+    },
+    {
+      "id": 104,
+      "name": "Digital Gift Card",
+      "type": "Gift Cards",
+      "price": 50000,
+      "stock": 999,
+      "image": "gift"
+    },
+    {
+      "id": 105,
+      "name": "Pour-Over Starter Kit",
+      "type": "Accessories",
+      "price": 88000,
+      "stock": 9,
+      "image": "kit"
+    }
   ],
   "events": [
-    { "id": 201, "title": "Sunrise Wellness & Coffee", "type": "Fitness Event", "date": "2026-07-06", "time": "07:00", "price": "TZS 35,000", "capacity": 40, "registered": 24 },
-    { "id": 202, "title": "Founders at Emwani", "type": "Networking Event", "date": "2026-07-12", "time": "18:30", "price": "RSVP", "capacity": 70, "registered": 51 },
-    { "id": 203, "title": "Culture Roast Night", "type": "Cultural Event", "date": "2026-07-19", "time": "19:00", "price": "TZS 25,000", "capacity": 60, "registered": 34 },
-    { "id": 204, "title": "Community Charity Brunch", "type": "Charity Event", "date": "2026-07-27", "time": "11:00", "price": "Donation", "capacity": 90, "registered": 63 }
+    {
+      "id": 201,
+      "title": "Sunrise Wellness & Coffee",
+      "type": "Fitness Event",
+      "date": "2026-07-06",
+      "time": "07:00",
+      "price": "TZS 35,000",
+      "capacity": 40,
+      "registered": 24
+    },
+    {
+      "id": 202,
+      "title": "Founders at Emwani",
+      "type": "Networking Event",
+      "date": "2026-07-12",
+      "time": "18:30",
+      "price": "RSVP",
+      "capacity": 70,
+      "registered": 51
+    },
+    {
+      "id": 203,
+      "title": "Culture Roast Night",
+      "type": "Cultural Event",
+      "date": "2026-07-19",
+      "time": "19:00",
+      "price": "TZS 25,000",
+      "capacity": 60,
+      "registered": 34
+    },
+    {
+      "id": 204,
+      "title": "Community Charity Brunch",
+      "type": "Charity Event",
+      "date": "2026-07-27",
+      "time": "11:00",
+      "price": "Donation",
+      "capacity": 90,
+      "registered": 63
+    }
   ],
   "blogs": [
-    { "id": 301, "title": "How Tanzanian Coffee Becomes a Luxury Ritual", "category": "Coffee Education", "excerpt": "A guide to roast profiles, brewing, and sensory notes at Emwani." },
-    { "id": 302, "title": "Why Cafés Are the New Community Hubs", "category": "Community Stories", "excerpt": "Designing meaningful moments for founders, artists, families, and wellness communities." },
-    { "id": 303, "title": "A Cultural Calendar for Masaki", "category": "Events", "excerpt": "Upcoming gatherings built around music, food, wellness, and connection." }
+    {
+      "id": 301,
+      "title": "How Tanzanian Coffee Becomes a Luxury Ritual",
+      "category": "Coffee Education",
+      "excerpt": "A guide to roast profiles, brewing, and sensory notes at Emwani."
+    },
+    {
+      "id": 302,
+      "title": "Why Cafés Are the New Community Hubs",
+      "category": "Community Stories",
+      "excerpt": "Designing meaningful moments for founders, artists, families, and wellness communities."
+    },
+    {
+      "id": 303,
+      "title": "A Cultural Calendar for Masaki",
+      "category": "Events",
+      "excerpt": "Upcoming gatherings built around music, food, wellness, and connection."
+    }
   ],
-  "gallery": ["Reserve bar", "Cultural night", "Signature brunch", "Coffee cupping", "Wellness morning", "Community table"],
+  "gallery": [
+    "Reserve bar",
+    "Cultural night",
+    "Signature brunch",
+    "Coffee cupping",
+    "Wellness morning",
+    "Community table"
+  ],
   "dashboard": {
     "metrics": [
-      { "label": "Daily Revenue", "value": "TZS 4.8M" },
-      { "label": "Monthly Revenue", "value": "TZS 116M" },
-      { "label": "Orders", "value": "186" },
-      { "label": "Customers", "value": "3,420" },
-      { "label": "Events", "value": "12" },
-      { "label": "Inventory Alerts", "value": "7" }
+      {
+        "label": "Daily Revenue",
+        "value": "TZS 4.8M"
+      },
+      {
+        "label": "Monthly Revenue",
+        "value": "TZS 116M"
+      },
+      {
+        "label": "Orders",
+        "value": "186"
+      },
+      {
+        "label": "Customers",
+        "value": "3,420"
+      },
+      {
+        "label": "Events",
+        "value": "12"
+      },
+      {
+        "label": "Inventory Alerts",
+        "value": "7"
+      }
     ],
-    "modules": ["Users", "Roles", "Permissions", "Products", "Categories", "Orders", "Order Items", "Payments", "Reservations", "Events", "Tickets", "Blogs", "Media", "Loyalty Points", "Coupons", "Notifications", "Inventory", "Suppliers", "Activity Logs", "Settings"]
+    "modules": [
+      "Users",
+      "Roles",
+      "Permissions",
+      "Products",
+      "Categories",
+      "Orders",
+      "Order Items",
+      "Payments",
+      "Reservations",
+      "Events",
+      "Tickets",
+      "Blogs",
+      "Media",
+      "Loyalty Points",
+      "Coupons",
+      "Notifications",
+      "Inventory",
+      "Suppliers",
+      "Activity Logs",
+      "Settings"
+    ]
+  },
+  "authorization": {
+    "company": "Emwani Café Holdings",
+    "realm": "EMWANI-MASAKI-HQ",
+    "policy": "Company-issued email, password, role, and authorization code are required for management access.",
+    "roles": [
+      {
+        "key": "super_admin",
+        "label": "Super Admin",
+        "code": "EMWANI-SUPER-2026",
+        "access": "Full platform ownership",
+        "permissions": [
+          "dashboard:all",
+          "users:manage",
+          "roles:manage",
+          "finance:manage",
+          "menu:manage",
+          "orders:manage",
+          "inventory:manage",
+          "events:manage",
+          "cms:manage",
+          "marketing:manage",
+          "settings:manage",
+          "audit:view"
+        ]
+      },
+      {
+        "key": "manager",
+        "label": "Admin / Manager",
+        "code": "EMWANI-MANAGER-2026",
+        "access": "Operational management",
+        "permissions": [
+          "dashboard:operations",
+          "users:view",
+          "menu:manage",
+          "orders:manage",
+          "inventory:manage",
+          "events:manage",
+          "cms:edit",
+          "marketing:campaigns",
+          "reports:view"
+        ]
+      },
+      {
+        "key": "staff",
+        "label": "Working Staff",
+        "code": "EMWANI-STAFF-2026",
+        "access": "Daily staff workspace",
+        "permissions": [
+          "orders:update",
+          "inventory:update",
+          "reservations:update",
+          "tasks:update",
+          "customers:assist"
+        ]
+      }
+    ],
+    "demoUsers": [
+      {
+        "id": "USR-001",
+        "name": "Amina Msuya",
+        "email": "super@emwani.co.tz",
+        "password": "Emwani#Super2026",
+        "role": "super_admin",
+        "department": "Executive Office",
+        "shift": "Leadership"
+      },
+      {
+        "id": "USR-014",
+        "name": "David Komba",
+        "email": "manager@emwani.co.tz",
+        "password": "Emwani#Manager2026",
+        "role": "manager",
+        "department": "Operations",
+        "shift": "Morning Lead"
+      },
+      {
+        "id": "USR-037",
+        "name": "Neema Ally",
+        "email": "staff@emwani.co.tz",
+        "password": "Emwani#Staff2026",
+        "role": "staff",
+        "department": "Front of House",
+        "shift": "Service Team"
+      }
+    ]
+  },
+  "management": {
+    "securityChecklist": [
+      "Verified company email",
+      "Password matched",
+      "Role authorization code matched",
+      "Session token issued",
+      "Audit event captured"
+    ],
+    "workQueues": [
+      {
+        "area": "Orders",
+        "open": 18,
+        "priority": "Preparing queue needs review"
+      },
+      {
+        "area": "Reservations",
+        "open": 9,
+        "priority": "Confirm evening tables"
+      },
+      {
+        "area": "Inventory",
+        "open": 7,
+        "priority": "Low stock and expiry checks"
+      },
+      {
+        "area": "Events",
+        "open": 4,
+        "priority": "RSVP reconciliation"
+      },
+      {
+        "area": "Staff Tasks",
+        "open": 12,
+        "priority": "Shift handover tasks"
+      }
+    ],
+    "auditTrail": [
+      "05:42 Manager reviewed order queue",
+      "05:37 Staff updated reservation status",
+      "05:22 Super admin exported revenue report",
+      "05:08 Inventory alert created for house beans"
+    ]
   }
 }

@@ -283,3 +283,116 @@ footer p { color: var(--muted); }
   footer { grid-template-columns: 1fr; flex-direction: column; }
   h1 { font-size: 52px; }
 }
+.management-cta {
+  margin: 20px clamp(18px, 5vw, 80px) 80px;
+  border: 1px solid rgba(212, 163, 115, 0.24);
+  border-radius: 34px;
+  background: linear-gradient(135deg, rgba(139, 46, 46, 0.26), rgba(31, 61, 59, 0.32));
+}
+.management-layout,
+.management-console {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.8fr) 1.2fr;
+  gap: 24px;
+  padding: 24px clamp(18px, 5vw, 80px) 90px;
+}
+.auth-card,
+.auth-help article,
+.demo-box,
+.profile-card,
+.queue-grid article,
+.security-list,
+.audit-list {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(18px);
+}
+.auth-help {
+  display: grid;
+  gap: 16px;
+}
+.auth-help article,
+.demo-box,
+.profile-card,
+.queue-grid article,
+.security-list,
+.audit-list {
+  padding: 22px;
+}
+.auth-card label {
+  display: grid;
+  gap: 8px;
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.auth-help span,
+.profile-card span,
+.queue-grid span {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.management-console aside {
+  display: grid;
+  align-content: start;
+  gap: 20px;
+}
+.console-main {
+  display: grid;
+  gap: 24px;
+}
+.vertical {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.queue-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.queue-grid b {
+  display: block;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 42px;
+}
+.queue-grid button {
+  border: 0;
+  border-radius: 999px;
+  background: var(--cream);
+  color: var(--black);
+  font-weight: 800;
+  padding: 10px 14px;
+}
+.security-list,
+.audit-list {
+  display: grid;
+  gap: 8px;
+}
+.security-list p,
+.audit-list p {
+  margin: 0;
+  color: var(--muted);
+}
+.loader {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 28px;
+}
+@media (max-width: 1050px) {
+  .management-layout,
+  .management-console,
+  .queue-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 760px) {
+  .management-layout,
+  .management-console,
+  .queue-grid { grid-template-columns: 1fr; }
+}

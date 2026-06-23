@@ -29,7 +29,8 @@ npm start       # run the Node.js back end and static front end
 - `/gallery` photo, video, and event highlight gallery
 - `/blog` CMS-ready content categories and article cards
 - `/contact` contact form, WhatsApp, location, phone, website, and opening hours
-- `/portal` customer registration and loyalty tiers
+- `/portal` customer registration, loyalty tiers, and a bridge to company management access
+- `/management` secured company authorization portal for super admin, manager/admin, and working staff roles
 - `/admin` dashboard metrics plus database/API modules
 - `/staff` staff dashboard for orders, inventory, reservations, and tasks
 
@@ -41,6 +42,10 @@ npm start       # run the Node.js back end and static front end
 - `GET /api/events` returns event calendar data
 - `GET /api/blogs` returns CMS blog previews
 - `GET /api/dashboard` returns metrics, modules, and runtime submissions
+- `POST /api/auth/login` verifies company email, password, role, and authorization code
+- `GET /api/auth/me` returns the authenticated management profile
+- `GET /api/management` returns role-aware management workspace data for valid sessions
+- `POST /api/auth/logout` clears the management session
 - `POST /api/reservation` stores reservation requests in memory
 - `POST /api/orders` stores order requests in memory
 - `POST /api/contact` stores contact form messages in memory
@@ -51,3 +56,11 @@ npm start       # run the Node.js back end and static front end
 ## Data model
 
 The canonical seed data lives in `data/store.json` and covers brand settings, menu items, shop products, events, blogs, gallery items, dashboard metrics, and database/API modules. Runtime form submissions are kept in memory by `server.js` for prototype simplicity.
+
+## Demo management credentials
+
+| Role | Email | Password | Authorization code |
+| --- | --- | --- | --- |
+| Super Admin | `super@emwani.co.tz` | `Emwani#Super2026` | `EMWANI-SUPER-2026` |
+| Admin / Manager | `manager@emwani.co.tz` | `Emwani#Manager2026` | `EMWANI-MANAGER-2026` |
+| Working Staff | `staff@emwani.co.tz` | `Emwani#Staff2026` | `EMWANI-STAFF-2026` |
