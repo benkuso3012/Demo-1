@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Emwani Café is a premium African luxury café, restaurant, lifestyle brand, and community hub in Masaki, Dar es Salaam.">
+    <title>Emwani Café | African Luxury Coffee & Community</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" data-link><span>EM</span><strong>Emwani<br>Café</strong></a>
+      <nav id="nav" aria-label="Primary navigation">
+        <a href="/about" data-link>About</a>
+        <a href="/menu" data-link>Menu</a>
+        <a href="/shop" data-link>Shop</a>
+        <a href="/events" data-link>Events</a>
+        <a href="/gallery" data-link>Gallery</a>
+        <a href="/blog" data-link>Blog</a>
+        <a href="/portal" data-link>Portal</a>
+        <a href="/management" data-link>Management</a>
+        <a href="/admin" data-link>Admin</a>
+        <a href="/contact" data-link>Contact</a>
+      </nav>
+      <button class="cart" id="cart-button" aria-label="Open cart">🛍️ <span id="cart-count">0</span></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">☰</button>
+    </header>
+    <main id="app" tabindex="-1"></main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="/src/main.js"></script>
+  </body>
+</html>
